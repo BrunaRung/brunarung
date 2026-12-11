@@ -1,21 +1,18 @@
 # 👋 Hey, I'm Bruna!
 
-> *Turning coffee into code and ideas into robots* ☕➡️💻➡️🤖
 
-I'm a 19-year-old IB student in Portugal 🇵🇹 who loves building things that actually *do* stuff, whether it's a web app, an iPhone widget, or a robot that has to think for itself.
+I'm a 17-year-old IB student in Portugal, who loves building things that actually *do* stuff, whether it's a web app, an iPhone widget, or a robot that has to think for itself.
 
 ---
 
 ## 🤖 Robotics: FTC Software Lead
 
-I'm the **Software Lead** of **Heroes of the Sea 🌊**, our FIRST Tech Challenge team.
+I'm the **Software Lead** of **Heroes of the Sea 🌊**, our FIRST Tech Challenge team. The second FTC Team in Portugal.
 
-- 🧠 I'm the brain behind the robot's brain: **TeleOp & Autonomous OpModes**
 - 🏟️ Competed at the **FTC Lisbon scrimmage** (DECODE season)
-- ☕ Fluent in Java, Android Studio and *"why isn't it deploying to the Control Hub?!"*
-- 🔧 Where code meets motors, sensors and a lot of duct tape
+- 🔧 Where code meets motors, sensors and a lot of zip ties
 
-📦 Check out the team: [`heroes_of_the_sea`](https://github.com/BrunaRung/heroes_of_the_sea)
+📦 Check out the team: [`heroes_of_the_sea`](https://github.com/BrunaRung/heroes_of_the_sea) | heroesofthesea.pt
 
 ---
 
