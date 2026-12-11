@@ -7,7 +7,7 @@ I'm a 17-year-old IB student in Portugal, which an obsession for Apple, who love
 
 ## Robotics: FTC Software Lead
 
-I'm the **Software Lead** of **Heroes of the Sea 🌊**, our FIRST Tech Challenge team. The second FTC Team in Portugal.
+I'm the **Software Lead** of **Heroes of the Sea**, our FIRST Tech Challenge team. The second FTC Team in Portugal.
 
 - Competed at the **FTC Lisbon scrimmage** (DECODE season)
 - Where code meets motors, sensors and a lot of zip ties
@@ -23,7 +23,6 @@ Check out the team: [`heroes_of_the_sea`](https://github.com/BrunaRung/heroes_of
 | 🎬 **Marvel Watchlist Widget** | iOS widget in SwiftUI + WidgetKit with a Marvel-themed UI |
 | 📊 **IB Grade Calculator** | Flask app that predicts IB grades |
 | 📚 **IB Study Tracker** | Web app with localStorage and JSON export |
-| 🐍 **Python Playground** | TCP client/server, OOP systems and more |
 | 🧸 **Smart Stress Ball** | Raspberry Pi Pico + BME280 + OLED (MicroPython) |
 
 ---
