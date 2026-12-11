@@ -1,22 +1,22 @@
-# 👋 Hey, I'm Bruna!
+# Hey, I'm Bruna!
 
 
 I'm a 17-year-old IB student in Portugal, who loves building things that actually *do* stuff, whether it's a web app, an iPhone widget, or a robot that has to think for itself.
 
 ---
 
-## 🤖 Robotics: FTC Software Lead
+## Robotics: FTC Software Lead
 
 I'm the **Software Lead** of **Heroes of the Sea 🌊**, our FIRST Tech Challenge team. The second FTC Team in Portugal.
 
-- 🏟️ Competed at the **FTC Lisbon scrimmage** (DECODE season)
-- 🔧 Where code meets motors, sensors and a lot of zip ties
+- Competed at the **FTC Lisbon scrimmage** (DECODE season)
+- Where code meets motors, sensors and a lot of zip ties
 
-📦 Check out the team: [`heroes_of_the_sea`](https://github.com/BrunaRung/heroes_of_the_sea) | heroesofthesea.pt
+Check out the team: [`heroes_of_the_sea`](https://github.com/BrunaRung/heroes_of_the_sea) | heroesofthesea.pt
 
 ---
 
-## 🛠️ What I Build
+## What I Build
 
 | Project | What it does |
 |---|---|
@@ -28,7 +28,7 @@ I'm the **Software Lead** of **Heroes of the Sea 🌊**, our FIRST Tech Challeng
 
 ---
 
-## 🧰 Toolbox
+## Tools I'm learning
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -40,25 +40,15 @@ I'm the **Software Lead** of **Heroes of the Sea 🌊**, our FIRST Tech Challeng
 
 ---
 
-## 🎯 Currently
+## Currently
 
-- 🎓 Finishing the **IB Diploma** (Computer Science HL, Math AA HL, Physics SL)
-- 🏛️ Aiming for CS programs in tech-focused universities
-- 🌊 Leading software for Heroes of the Sea
-- 🌍 Fluent in **Português** and **English**
-
----
-
-## 🎲 Fun Facts
-
-- 🤖 My robot follows my code. My code follows... *eventually*.
-- 🐛 I don't have bugs, I have *undocumented features*.
-- 🌊 Yes, our team name is a pirate-y flex.
+- Finishing the **IB Diploma** (Computer Science HL, Math AA HL, Physics SL)
+- Aiming for CS programs in tech-focused universities
+- Leading software for Heroes of the Sea
+- Fluent in **Português** and **English**
 
 ---
 
-## 📫 Let's Connect
 
-Got a robotics idea, a cool project, or a wild bug to debug together? Open an issue, send a message, or just say hi! 🚀
 
 <p align="center"><i>"It works on my robot."</i> 🤖</p>
