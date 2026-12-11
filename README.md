@@ -45,7 +45,7 @@ Check out the team: [`heroes_of_the_sea`](https://github.com/BrunaRung/heroes_of
 - Finishing the **IB Diploma** (Computer Science HL, Math AA HL, Physics SL)
 - Aiming for CS programs in tech-focused universities
 - Leading software for Heroes of the Sea
-- Fluent in **Português** and **English**
+- Fluent in Portuguese and English, learning German
 
 ---
 
