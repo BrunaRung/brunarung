@@ -12,7 +12,7 @@ I'm the **Software Lead** of **Heroes of the Sea 🌊**, our FIRST Tech Challeng
 - Competed at the **FTC Lisbon scrimmage** (DECODE season)
 - Where code meets motors, sensors and a lot of zip ties
 
-Check out the team: [`heroes_of_the_sea`](https://github.com/BrunaRung/heroes_of_the_sea) | [`website`] (https://heroesofthesea.pt)
+Check out the team: [`heroes_of_the_sea`](https://github.com/BrunaRung/heroes_of_the_sea) | [`website`](https://heroesofthesea.pt)
 
 ---
 
