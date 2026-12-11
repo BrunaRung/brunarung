@@ -1,7 +1,7 @@
 # Hey, I'm Bruna!
 
 
-I'm a 17-year-old IB student in Portugal, who loves building things that actually *do* stuff, whether it's a web app, an iPhone widget, or a robot that has to think for itself.
+I'm a 17-year-old IB student in Portugal, which an obsession for Apple, who loves building things that actually *do* stuff, whether it's a web app, an iPhone widget, or a robot that has to think for itself.
 
 ---
 
@@ -12,7 +12,7 @@ I'm the **Software Lead** of **Heroes of the Sea 🌊**, our FIRST Tech Challeng
 - Competed at the **FTC Lisbon scrimmage** (DECODE season)
 - Where code meets motors, sensors and a lot of zip ties
 
-Check out the team: [`heroes_of_the_sea`](https://github.com/BrunaRung/heroes_of_the_sea) | heroesofthesea.pt
+Check out the team: [`heroes_of_the_sea`](https://github.com/BrunaRung/heroes_of_the_sea) | [`website`] (https://heroesofthesea.pt)
 
 ---
 
