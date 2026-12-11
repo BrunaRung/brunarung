@@ -51,4 +51,4 @@ Check out the team: [`heroes_of_the_sea`](https://github.com/BrunaRung/heroes_of
 
 
 
-<p align="center"><i>"It works on my robot."</i> 🤖</p>
+<p align="center"><i>"It works on my robot."</i></p>
